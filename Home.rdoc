@@ -1,8 +1,8 @@
-# ChinaTunnel (requires root)
+= ChinaTunnel (requires root)
 
 一個可以在Android設備上解鎖中國視頻和音樂的軟件。
 
-# Why ChinaTunnel?
+= Why ChinaTunnel?
 
 == ChinaTunnel的開發主要是為了解決以下問題：
 
