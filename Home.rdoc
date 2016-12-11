@@ -4,7 +4,7 @@
 
 # Why ChinaTunnel?
 
-ChinaTunnel的開發主要是為了解決以下問題：
+== ChinaTunnel的開發主要是為了解決以下問題：
 
 很多基於IP的地址驗證，比如QQ音樂，騰訊視頻，在DNS服務器上是沒有辦法實現的，所以你使用DNS服務器無法正常解鎖這些網站。
 
@@ -24,7 +24,7 @@ ChinaTunnel在任何網絡中，WIFI和3G、4G環境下都可以用。
 
 ChinaTunnel只會干預需要解鎖的link，對不需要解鎖的你仍然訪問的是你本地的離你最近的服務器，保證你訪問不需要解鎖的網站的時候依然有最快最穩定的網速。
 
-How to use： 首先你的設備必須可以獲取root權限，否則切勿安裝。
+== How to use： 首先你的設備必須可以獲取root權限，否則切勿安裝。
 
 從Goolge Play下載本軟件安裝版，或者在Gooogle play搜索ChinaTunnel並安裝。
 
@@ -40,7 +40,7 @@ How to use： 首先你的設備必須可以獲取root權限，否則切勿安�
 
 不要把Chinatunnel其他解鎖方案同時運行，尤其是不要把Chinatunnel和DNS解鎖服務器同時配置。如果你安裝了Chinatunnel，請把您的DNS設置為默認。
 
-一些需要註意的問題：
+== 一些需要註意的問題：
 
 有些用戶在root的時候使用的是360的root工具，或者Kinguser的root授權工具，這些工具會和chinatunnel有兼容性的問題，主要是原因是因為這些工具在root授權上有bug(推薦用supersu.apk作為root授權工具)，因此如果您的手機root了但是卻無法開啟chinatunnel,請檢查是不是這個原因引起的；
 
@@ -54,9 +54,9 @@ B站客戶端請用最新版4.30版本，google play上的4.29.1已經作廢不�
 
 最後，感謝您的支持！
 
-Why ChinaTunnel?
+= Why ChinaTunnel?
 
-ChinaTunnel的开发主要是为了解决以下问题：
+== ChinaTunnel的开发主要是为了解决以下问题：
 
 很多基于IP的地址验证，比如QQ音乐，腾讯视频，在DNS服务器上是没有办法实现的，所以你使用DNS服务器无法正常解锁这些网站。
 
@@ -76,7 +76,7 @@ ChinaTunnel在任何网络中，WIFI和3G、4G环境下都可以用。
 
 ChinaTunnel只会干预需要解锁的link，对不需要解锁的你仍然访问的是你本地的离你最近的服务器，保证你访问不需要解锁的网站的时候依然有最快最稳定的网速。
 
-How to use： 首先你的设备必须可以获取root权限，否则切勿安装。
+== How to use： 首先你的设备必须可以获取root权限，否则切勿安装。
 
 从Goolge Play下载本软件安装版，或者在Gooogle play搜索ChinaTunnel并安装。
 
@@ -92,7 +92,7 @@ How to use： 首先你的设备必须可以获取root权限，否则切勿安�
 
 不要把Chinatunnel其他解锁方案同时运行，尤其是不要把Chinatunnel和DNS解锁服务器同时配置。如果你安装了Chinatunnel，请把您的DNS设置为默认。
 
-一些需要注意的问题：
+== 一些需要注意的问题：
 
 有些用户在root的时候使用的是360的root工具，或者Kinguser的root授权工具，这些工具会和chinatunnel有兼容性的问题，主要是原因是因为这些工具在root授权上有bug(推荐用supersu.apk作为root授权工具)，因此如果您的手机root了但是却无法开启chinatunnel,请检查是不是这个原因引起的；
 
