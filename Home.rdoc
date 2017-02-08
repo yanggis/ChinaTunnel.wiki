@@ -54,6 +54,11 @@ B站客戶端請用最新版4.30版本，google play上的4.29.1已經作廢不�
 
 如果您使用中有任何問題，或者想增加新的解鎖網站，請在issues裏進行反饋！！
 
+反饋問題或者捐款給我們購買更好的服務器可以通過以下方式:
+Wechat:yanggissg
+支付寶:xiankungis@163.com
+Paypal:xiankun@nus.edu.sg
+
 最後，感謝您的支持！
 
 = Why ChinaTunnel?
@@ -107,5 +112,10 @@ ChinaTunnel只会干预需要解锁的link，对不需要解锁的你仍然访�
 B站客户端请用最新版4.30版本，google play上的4.29.1已经作废不允许连接B站服务器了。Google搜索安装最新的4.30版本即可。
 
 如果您使用中有任何问题，或者想增加新的解锁网站，请在issues里进行反馈！！
+
+反馈问题或者捐款给我们购买更好的服务器可以通过以下方式:
+Wechat:yanggissg
+支付宝:xiankungis@163.com
+Paypal:xiankun@nus.edu.sg
 
 最后，感谢您的支持！
