@@ -6,12 +6,12 @@
 
 == ChinaTunnel的開發主要是為了解決以下問題：
 
-## 如何使用最新版的ChinaTunnelVPN
-## 第一部分：账号注册
-# 1.1 在手机或者电脑上打开浏览器，输入网址http://pay.yanggis.com   打开以下界面开始注册：
+== 如何使用最新版的ChinaTunnelVPN
+== 第一部分：账号注册
+=== 1.1 在手机或者电脑上打开浏览器，输入网址http://pay.yanggis.com   打开以下界面开始注册：
 ![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/0.jpg)
 
-# 1.2 注册完成即可点登录，输入注册的账号和密码登录，登录成功后如下图，注意右上角的菜单按钮：
+=== 1.2 注册完成即可点登录，输入注册的账号和密码登录，登录成功后如下图，注意右上角的菜单按钮：
 ![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/01.jpg)
 
 # 1.3 点击右上角的菜单按钮打开如下界面，这个时候不要充值，可以先点击“3-服务器节点-流量”查看服务器相关信息：
