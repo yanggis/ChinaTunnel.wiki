@@ -9,59 +9,59 @@
 == 如何使用最新版的ChinaTunnelVPN
 == 第一部分：账号注册
 === 1.1 在手机或者电脑上打开浏览器，输入网址http://pay.yanggis.com   打开以下界面开始注册：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/0.jpg)
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/0.jpg
 
 === 1.2 注册完成即可点登录，输入注册的账号和密码登录，登录成功后如下图，注意右上角的菜单按钮：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/01.jpg)
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/01.jpg
 
-# 1.3 点击右上角的菜单按钮打开如下界面，这个时候不要充值，可以先点击“3-服务器节点-流量”查看服务器相关信息：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/02.jpg)
+=== 1.3 点击右上角的菜单按钮打开如下界面，这个时候不要充值，可以先点击“3-服务器节点-流量”查看服务器相关信息：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/02.jpg
 
-# 1.4 打开后界面如下，会列出各服务器节点信息，包括连接参数和服务器当前状态，点击绿色按钮“查看服务器参数详情”，可以获得VPN服务器分配给您的连接参数：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/03.jpg)
+=== 1.4 打开后界面如下，会列出各服务器节点信息，包括连接参数和服务器当前状态，点击绿色按钮“查看服务器参数详情”，可以获得VPN服务器分配给您的连接参数：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/03.jpg
 
-# 1.5 打开服务器参数详情界面如下图，需要3个连接参数，分别是服务器地址，服务器端口和密码，在后面的ChinaTunnelVPN软件当中您会需要填入这三个参数，以下是系统分配给您的连接参数和ChinaTunnelVPN上的连接参数的对应关系：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/04.jpg)
+=== 1.5 打开服务器参数详情界面如下图，需要3个连接参数，分别是服务器地址，服务器端口和密码，在后面的ChinaTunnelVPN软件当中您会需要填入这三个参数，以下是系统分配给您的连接参数和ChinaTunnelVPN上的连接参数的对应关系：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/04.jpg
 
-## 第二部分，ChinaTunnelVPN软件配置：
-# 2.1 下载安装ChinaTunnelVPN,可以从本网址直接下载apk文件安装，需要特别注意，针对小米盒子3和小米盒子4，有专门的定制版，不要下载错了。下载安装完成后可以直接启动，启动界面如下图，第一步需要根据您从以上步骤获得配置参数填入到本VPN软件当中，可以点图中的小笔形状的图标开始编辑：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/1.jpg)
+== 第二部分，ChinaTunnelVPN软件配置：
+=== 2.1 下载安装ChinaTunnelVPN,可以从本网址直接下载apk文件安装，需要特别注意，针对小米盒子3和小米盒子4，有专门的定制版，不要下载错了。下载安装完成后可以直接启动，启动界面如下图，第一步需要根据您从以上步骤获得配置参数填入到本VPN软件当中，可以点图中的小笔形状的图标开始编辑：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/1.jpg
 
-# 2.2 打开编辑界面，可以先点击配置名称，为该配置设置一个容易记的名称：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/3.jpg)
+=== 2.2 打开编辑界面，可以先点击配置名称，为该配置设置一个容易记的名称：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/3.jpg
 
-# 2.3 然后依次，根据修改服务器名称，连接端口和密码，并点对号按钮保存：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/2.jpg)
+=== 2.3 然后依次，根据修改服务器名称，连接端口和密码，并点对号按钮保存：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/2.jpg
 
-# 2.4 然后回到主界面，并选中当前的配置文件，然后点橙色按钮启动VPN服务：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/9.jpg)
+=== 2.4 然后回到主界面，并选中当前的配置文件，然后点橙色按钮启动VPN服务：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/9.jpg
 
-# 2.5 VPN启动成功后会变成绿色：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/10.jpg)
+=== 2.5 VPN启动成功后会变成绿色：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/10.jpg
 
-# 2.6 然后可以测试连接是否成功，需要注意的是，如果你是安装完之后第一次运行VPN，需要大概等1-2分钟再关闭VPN，然后再打开测试VPN是否可以正常初始化成功，第二次启动之后可以点连接测试，如果连接成功，就可以打开浏览器测试你是否在中国大陆了：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/11.jpg)
+=== 2.6 然后可以测试连接是否成功，需要注意的是，如果你是安装完之后第一次运行VPN，需要大概等1-2分钟再关闭VPN，然后再打开测试VPN是否可以正常初始化成功，第二次启动之后可以点连接测试，如果连接成功，就可以打开浏览器测试你是否在中国大陆了：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/11.jpg
 
 
-# 2.7 如果你是电视盒子，可以按要遥控上的主页键把VPN切换到后台，然后打开腾讯云视听或者爱奇艺等软件测试是否可以看视频，如果你是手机用户，可以按手机HOME键把VPN切换到后台，然后打开浏览器，输入以下网址：
+=== 2.7 如果你是电视盒子，可以按要遥控上的主页键把VPN切换到后台，然后打开腾讯云视听或者爱奇艺等软件测试是否可以看视频，如果你是手机用户，可以按手机HOME键把VPN切换到后台，然后打开浏览器，输入以下网址：
 http://ipservice.163.com/isFromMainland
 查看返回结果是否为true，如果为true就说明手机处于中国大陆了。
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/12.jpg)
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/12.jpg
 
-# 2.8 最后可以切换回到ChinaTunnelVPN界面，看到VPN当前的消耗流量：
-![image](https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/13.jpg)
+=== 2.8 最后可以切换回到ChinaTunnelVPN界面，看到VPN当前的消耗流量：
+https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/13.jpg
 
-## 一些特别需要注意的地方
-3.1 每个服务器针对不同的视频商解锁速度不一样，请多尝试不同的服务器，才能找到最适合您所在地的速度最快的服务器；
+== 一些特别需要注意的地方
+=== 3.1 每个服务器针对不同的视频商解锁速度不一样，请多尝试不同的服务器，才能找到最适合您所在地的速度最快的服务器；
 
-3.2 VPN密码区分大小，例如您的密码是lY6Tsu，第一个字母是小写的字母l(L的小写)，不是大写的字母I(i的大写)，更不是数字1;这几个字母特别容易弄混。如果您动VPN一直显示VPN流量为0，极有可能您的密码输入错了；
+=== 3.2 VPN密码区分大小，例如您的密码是lY6Tsu，第一个字母是小写的字母l(L的小写)，不是大写的字母I(i的大写)，更不是数字1;这几个字母特别容易弄混。如果您动VPN一直显示VPN流量为0，极有可能您的密码输入错了；
 
-3.3 有些用户在启动vpn服务之后一直显示流量为0，这种主要是您本地dns的无法解析我们的服务器域名，可以ping一下我们的服务器域名，获取IP之后，在vpn服务器的地方直接填服务器IP就好了，切记，这个IP会经常变化，需要隔一段检查更新IP；
+=== 3.3 有些用户在启动vpn服务之后一直显示流量为0，这种主要是您本地dns的无法解析我们的服务器域名，可以ping一下我们的服务器域名，获取IP之后，在vpn服务器的地方直接填服务器IP就好了，切记，这个IP会经常变化，需要隔一段检查更新IP；
 
-3.4 有些服务器播放小米盒子自带视频会报错601错误，可以多测试几个服务器，比如新加坡2，伦敦，香港2等不会报错；
+=== 3.4 有些服务器播放小米盒子自带视频会报错601错误，可以多测试几个服务器，比如新加坡2，伦敦，香港2等不会报错；
 
-3.5 如果以上情况都试过，显示VPN流量还是为0，则可以把VPN软件卸载，再重新安装试试；
+=== 3.5 如果以上情况都试过，显示VPN流量还是为0，则可以把VPN软件卸载，再重新安装试试；
 
-3.6 重要提醒：请先试用，请先试用，先别着急充值，觉得VPN速度满足您的要求再购买套餐；
+=== 3.6 重要提醒：请先试用，请先试用，先别着急充值，觉得VPN速度满足您的要求再购买套餐；
 
 最后，感谢您的支持！
