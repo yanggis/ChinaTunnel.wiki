@@ -8,7 +8,7 @@
 
 == 如何使用最新版的ChinaTunnelVPN
 == 第一部分：账号注册
-=== 1.1 在手机或者电脑上打开浏览器，输入网址http://pay.yanggis.com   打开以下界面开始注册：
+=== 1.1 在手机或者电脑上打开浏览器，输入网址 http://pay.yanggis.com (电脑打开会比较方便) 打开以下界面开始注册：
 https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/0.jpg
 
 === 1.2 注册完成即可点登录，输入注册的账号和密码登录，登录成功后如下图，注意右上角的菜单按钮：
