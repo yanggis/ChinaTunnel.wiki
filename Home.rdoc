@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/2.jpg
 === 2.4 然后回到主界面，并选中当前的配置文件，然后点橙色按钮启动VPN服务：
 https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/9.jpg
 
-=== 2.5 VPN启动成功后会变成绿色：
+=== 2.5 VPN启动成功后会变成显示已连接：
 https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/10.jpg
 
 === 2.6 然后可以测试连接是否成功，需要注意的是，如果你是安装完之后第一次运行VPN，需要大概等1-2分钟再关闭VPN，然后再打开测试VPN是否可以正常初始化成功，第二次启动之后可以点连接测试，如果连接成功，就可以打开浏览器测试你是否在中国大陆了：
