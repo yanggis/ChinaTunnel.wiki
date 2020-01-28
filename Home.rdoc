@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/02.jpg
 === 1.4 打开后界面如下，会列出各服务器节点信息，包括连接参数和服务器当前状态，点击绿色按钮“查看服务器参数详情”，可以获得VPN服务器分配给您的连接参数：
 https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/03.jpg
 
-=== 1.5 打开服务器参数详情界面如下图，需要3个连接参数，分别是服务器地址，服务器端口和密码，在后面的ChinaTunnelVPN软件当中您会需要填入这三个参数，以下是系统分配给您的连接参数和ChinaTunnelVPN上的连接参数的对应关系：
+=== 1.5 打开服务器参数详情界面如下图，需要3个连接参数，分别是服务器地址，服务器端口和密码，在后面的ChinaTunnelVPN软件当中您会需要填入这三个参数【如果是电视盒子操作，可以直接在电视盒子上接上键盘鼠标配置会更加方便】，以下是系统分配给您的连接参数和ChinaTunnelVPN上的连接参数的对应关系：
 https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/04.jpg
 
 ```diff
