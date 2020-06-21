@@ -83,6 +83,8 @@ https://raw.githubusercontent.com/yanggis/ChinaTunnel/master/img/13.jpg
 
 === 3.13 如果您在手机上使用ChinaTunnelVPN，开启vpn后过一段VPN在后台自动关闭，请检查您的手机是否针对ChinaTunnelVPN设置了电池优化导，关闭电池优化即可；
 
-=== 3.14 重要提醒：请先试用，请先试用，先别着急充值，觉得VPN速度满足您的要求再购买套餐；
+=== 3.14 您也可以按如下方法设置ChinaTunnelVPN开机启动，在您的设备上找到系统设置，找到WLAN和互联网，再找到VPN并打开，然后看到ChinaTunnelVPN,打开“始终开启的VPN”，就可以在系统启动是自动启动ChinaTunnelVPN服务了；小米盒子可能需要先安装系统设置APP.apk才可以看到系统设置界面；
+
+=== 3.15 重要提醒：请先试用，请先试用，先别着急充值，觉得VPN速度满足您的要求再购买套餐；
 
 最后，感谢您的支持！
